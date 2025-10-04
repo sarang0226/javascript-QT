@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Remove Duplicates from Array</title>
+</head>
+<body>
+    <h1>Remove Duplicates from Array</h1>
+
+    <p id="result"></p>
+
+    <script>
+        // Example array with duplicates
+        let numbers = [2, 5, 8, 2, 12, 5, 16, 20];
+
+        // Remove duplicates using Set
+        let uniqueNumbers = [...new Set(numbers)];
+
+        // Display result
+        document.getElementById("result").innerHTML = "Array without duplicates: " + uniqueNumbers;
+    </script>
+</body>
+</html>

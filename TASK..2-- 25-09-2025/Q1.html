@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Largest Number</title>
+</head>
+<body>
+  <h1>Find Largest Number</h1>
+  <p id="result"></p>
+
+  <script>
+    //// Create an array of 10 numbers
+    let numbers = [15, 3, 89, 45, 22, 67, 90, 12, 56, 38];
+
+    //// Find the largest using Math.max()
+    let largest = Math.max(...numbers);
+
+    //// Show result
+    document.getElementById("result").innerText = "Largest number is: " + largest;
+  </script>
+</body>
+</html>

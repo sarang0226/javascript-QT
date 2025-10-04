@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Array Methods Simple Demo</title>
+</head>
+<body>
+  <h1>Array Methods Examples</h1>
+  <pre id="output"></pre>
+
+  <script>
+    const nums = [3, 7, 2, 7, 5, 2];
+    const users = [
+      { id: 1, name: 'Asha', active: true },
+      { id: 2, name: 'Vikram', active: false },
+      { id: 3, name: 'Sara', active: true },
+      { id: 4, name: 'Vikram', active: true }
+    ];
+
+    let text = "";
+
+    // indexOf
+    text += "indexOf(7): " + nums.indexOf(7) + "\n"; // 1
+
+    // lastIndexOf
+    text += "lastIndexOf(2): " + nums.lastIndexOf(2) + "\n"; // 5
+
+    // includes
+    text += "includes(5): " + nums.includes(5) + "\n"; // true
+    text += "includes(10): " + nums.includes(10) + "\n"; // false
+
+    // find
+    const firstVikram = users.find(u => u.name === "Vikram");
+    text += "find user with name 'Vikram': " + JSON.stringify(firstVikram) + "\n";
+
+    // findIndex
+    const idxActive = users.findIndex(u => u.active);
+    text += "findIndex of first active user: " + idxActive + "\n";
+
+    // findLast (new)
+    if (Array.prototype.findLast) {
+      const lastActive = users.findLast(u => u.active);
+      text += "findLast active user: " + JSON.stringify(lastActive) + "\n";
+    } else {
+      text += "findLast not supported in this browser\n";
+    }
+
+    // findLastIndex (new)
+    if (Array.prototype.findLastIndex) {
+      const lastVikramIdx = users.findLastIndex(u => u.name === "Vikram");
+      text += "findLastIndex of 'Vikram': " + lastVikramIdx + "\n";
+    } else {
+      text += "findLastIndex not supported in this browser\n";
+    }
+
+    // show result
+    document.getElementById("output").innerText = text;
+  </script>
+</body>
+</html>
+   

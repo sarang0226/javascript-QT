@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Arithmetic Operators</title>
+</head>
+<body>
+  <h2>JavaScript Arithmetic Operators Example</h2>
+  <pre id="output"></pre>
+
+  <script>
+    // Arithmetic Operators Example
+    let a = 5;
+    let b = 7;
+    let result = "";
+
+    result += "a = " + a + ", b = " + b + "\n\n";
+
+    // 1. Addition
+    result += "a + b = " + (a + b) + "\n";
+
+    // 2. Subtraction
+    result += "a - b = " + (a - b) + "\n";
+
+    // 3. Multiplication
+    result += "a * b = " + (a * b) + "\n";
+
+    // 4. Division
+    result += "a / b = " + (a / b) + "\n";
+
+    // 5. Modulus (remainder)
+    result += "a % b = " + (a % b) + "\n";
+
+    // 6. Exponentiation (power)
+    result += "a ** b = " + (a ** b) + "\n";
+
+    // 7. Increment
+    let x = a;
+    result += "\nIncrement Example (x starts at " + a + ")\n";
+    result += "++x = " + (++x) + "\n";
+    result += "x++ = " + (x++) + " (then x becomes " + x + ")\n";
+
+    // 8. Decrement
+    let y = b;
+    result += "\nDecrement Example (y starts at " + b + ")\n";
+    result += "--y = " + (--y) + "\n";
+    result += "y-- = " + (y--) + " (then y becomes " + y + ")\n";
+
+    // Show results on page
+    document.getElementById("output").textContent = result;
+  </script>
+</body>
+</html>

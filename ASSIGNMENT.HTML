@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Assignment Operators</title>
+</head>
+<body>
+    <h1>JavaScript Assignment Operators Example</h1>
+    <p>Open browser console (F12 → Console) to see results.</p>
+
+    <script>
+        let a = 10;
+        let b = 5;
+
+        console.log("Initial values: a =", a, ", b =", b);
+
+        // =  (Simple assignment)
+        let x = 20;
+        console.log("x = 20 ->", x);
+
+        // +=  (Addition assignment)
+        x += 5; // equivalent to x = x + 5
+        console.log("x += 5 ->", x);
+
+        // -=  (Subtraction assignment)
+        x -= 3; // equivalent to x = x - 3
+        console.log("x -= 3 ->", x);
+
+        // *=  (Multiplication assignment)
+        x *= 2; // equivalent to x = x * 2
+        console.log("x *= 2 ->", x);
+
+        // /=  (Division assignment)
+        x /= 4; // equivalent to x = x / 4
+        console.log("x /= 4 ->", x);
+
+        // %=  (Remainder assignment)
+        x %= 3; // equivalent to x = x % 3
+        console.log("x %= 3 ->", x);
+
+        // **=  (Exponentiation assignment)
+        x **= 3; // equivalent to x = x ** 3
+        console.log("x **= 3 ->", x);
+
+        // <<=  (Left shift assignment)
+        a <<= 1; // equivalent to a = a << 1
+        console.log("a <<= 1 ->", a);
+
+        // >>=  (Right shift assignment)
+        a >>= 2; // equivalent to a = a >> 2
+        console.log("a >>= 2 ->", a);
+
+        // >>>=  (Unsigned right shift assignment)
+        a >>>= 1; // equivalent to a = a >>> 1
+        console.log("a >>>= 1 ->", a);
+
+        // &=  (Bitwise AND assignment)
+        a &= 3; // equivalent to a = a & 3
+        console.log("a &= 3 ->", a);
+
+        // |=  (Bitwise OR assignment)
+        a |= 2; // equivalent to a = a | 2
+        console.log("a |= 2 ->", a);
+
+        // ^=  (Bitwise XOR assignment)
+        a ^= 1; // equivalent to a = a ^ 1
+        console.log("a ^= 1 ->", a);
+
+        // ||=  (Logical OR assignment)
+        let c = null;
+        c ||= "Default"; // equivalent to c = c || "Default"
+        console.log("c ||= 'Default' ->", c);
+
+        // &&=  (Logical AND assignment)
+        let d = "Hello";
+        d &&= "World"; // equivalent to d = d && "World"
+        console.log("d &&= 'World' ->", d);
+
+        // ??=  (Nullish coalescing assignment)
+        let e = null;
+        e ??= "New Value"; // equivalent to e = e ?? "New Value"
+        console.log("e ??= 'New Value' ->", e);
+
+    </script>
+</body>
+</html>

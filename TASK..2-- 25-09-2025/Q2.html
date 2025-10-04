@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reverse Array</title>
+</head>
+<body>
+  <h1>Reverse Array without .reverse()</h1>
+  <p id="result"></p>
+
+  <script>
+    // Create an array
+    let arr = [1, 2, 3, 4, 5];
+
+    // Empty array to store reversed values
+    let reversed = [];
+
+    // Loop from the last element to the first
+    for (let i = arr.length - 1; i >= 0; i--) {
+      reversed.push(arr[i]);  // add each element to reversed array
+    }
+
+    // Display result
+    document.getElementById("result").innerText =
+      "Original Array: " + arr + "\nReversed Array: " + reversed;
+  </script>
+</body>
+</html>

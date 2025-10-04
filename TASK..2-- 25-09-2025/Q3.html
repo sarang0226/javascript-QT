@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Find First Number Greater Than Value</title>
+</head>
+<body>
+    
+    <h1>Find First Number Greater Than a Value</h1>
+
+    <script>
+        
+        let numbers = [2, 5, 8, 12, 16, 20];
+
+     
+        let threshold = 10;
+
+        
+        let firstGreater = numbers.find(num => num > threshold);
+
+
+        if(firstGreater !== undefined){
+            console.log("First number greater than " + threshold + " is: " + firstGreater);
+        } else {
+            console.log("No number is greater than " + threshold);
+        }
+    </script>
+</body>
+</html>
+

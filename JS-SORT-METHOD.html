@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Array Sorting & Math Methods</title>
+</head>
+<body>
+  <h1>JavaScript Sorting & Math Methods</h1>
+  <pre id="output"></pre>
+
+  <script>
+    let out = "";
+
+    // 1. Alphabetic Sort
+    let fruits = ["Banana", "Apple", "Mango", "Orange"];
+    out += "Original Fruits: " + fruits + "\n";
+    out += "Alphabetic Sort: " + fruits.sort() + "\n\n";
+
+    // 2. Array sort() - as strings
+    let numbers = [40, 100, 1, 5, 25, 10];
+    out += "Original Numbers: " + numbers + "\n";
+    out += "Default sort() (string compare): " + numbers.sort() + "\n\n";
+
+    // 3. Array reverse()
+    let nums1 = [1, 2, 3, 4, 5];
+    out += "Original: " + nums1 + "\n";
+    nums1.reverse();
+    out += "After reverse(): " + nums1 + "\n\n";
+
+    // 4. Array toSorted() (ES2023) - does not change original
+    let nums2 = [3, 1, 2];
+    let sortedNums2 = nums2.toSorted();
+    out += "Original nums2: " + nums2 + "\n";
+    out += "toSorted(): " + sortedNums2 + "\n\n";
+
+    // 5. Array toReversed() (ES2023) - does not change original
+    let nums3 = [1, 2, 3];
+    let revNums3 = nums3.toReversed();
+    out += "Original nums3: " + nums3 + "\n";
+    out += "toReversed(): " + revNums3 + "\n\n";
+
+    // 6. Sorting Objects
+    let persons = [
+      {name: "John", age: 30},
+      {name: "Alice", age: 25},
+      {name: "Bob", age: 35}
+    ];
+    persons.sort((a, b) => a.age - b.age); // sort by age
+    out += "Sorted Objects by age: " + JSON.stringify(persons) + "\n\n";
+
+    // 7. Numeric Sort (ascending & descending)
+    let nums4 = [40, 100, 1, 5, 25, 10];
+    out += "Original nums4: " + nums4 + "\n";
+    out += "Numeric Sort Asc: " + nums4.sort((a, b) => a - b) + "\n";
+    out += "Numeric Sort Desc: " + nums4.sort((a, b) => b - a) + "\n\n";
+
+    // 8. Random Sort
+    let nums5 = [1, 2, 3, 4, 5, 6, 7, 8];
+    nums5.sort(() => Math.random() - 0.5);
+    out += "Random Sort: " + nums5 + "\n\n";
+
+    // 9. Math.min() and Math.max()
+    let nums6 = [40, 100, 1, 5, 25, 10];
+    out += "Numbers: " + nums6 + "\n";
+    out += "Math.min(): " + Math.min(...nums6) + "\n";
+    out += "Math.max(): " + Math.max(...nums6) + "\n";
+
+    // Show on page
+    document.getElementById("output").innerText = out;
+  </script>
+</body>
+</html>

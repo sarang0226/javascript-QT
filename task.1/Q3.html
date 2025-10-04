@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Person Object Properties</title>
+</head>
+<body>
+    <h1> LOVELY PERSON OBJECT PROPERTIES </h1>
+    <div id="output"></div>
+
+    <script>
+        // Create a person object
+        let person = {
+            name: "Riyaa",
+            age: 21,
+            city: "kolhapur",
+            profession: "Marathi Actor "
+        };
+
+        let result = ""; // To store output
+
+        // Loop through all properties
+        for (let key in person) {
+            result += key + " : " + person[key] + "<br>";
+        }
+
+        // Display on webpage
+        document.getElementById("output").innerHTML = result;
+    </script>
+</body>
+</html>

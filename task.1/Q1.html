@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Check Number</title>
+</head>
+<body>
+    <h1>Check if a Number is Positive, Negative, or Zero</h1>
+    <p id="result"></p>
+
+    <script>
+        let num = Number(prompt("Enter a number:"));
+
+        let result = (num > 0) 
+                        ? "The number is Positive" 
+                        : (num < 0) 
+                            ? "The number is Negative" 
+                            : "The number is Zero";
+
+        document.getElementById("result").textContent = result;
+    </script>
+</body>
+</html>
+
+

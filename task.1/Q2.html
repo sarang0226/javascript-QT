@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Numbers 1 to 10</title>
+</head>
+<body>
+    <h1>Numbers from 1 to 10</h1>
+    <p id="numbers"></p>
+
+    <script>
+        let output = ""; // To store numbers
+
+        // Loop from 1 to 10
+        for (let i = 1; i <= 10; i++) {
+            output += i + " "; // Add number and a space
+        }
+
+        // Display on webpage
+        document.getElementById("numbers").textContent = output;
+    </script>
+</body>
+</html>

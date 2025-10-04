@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Data Types Example</title>
+</head>
+<body>
+    <h1>JavaScript Data Types Demo</h1>
+    <p>Open your browser console (F12 → Console) to see outputs.</p>
+
+    <script>
+        // ===== Primitive Data Types =====
+        let myString = "Hello, JavaScript!";    // String
+        let myNumber = 42;                       // Number
+        let myBigInt = 12345678901234567890n;   // BigInt
+        let myBoolean = true;                    // Boolean
+        let myUndefined;                         // Undefined
+        let myNull = null;                       // Null
+        let mySymbol = Symbol("uniqueId");       // Symbol
+
+        // ===== Reference (Non-Primitive) Data Types =====
+        let myObject = { name: "Alice", age: 25 };  // Object
+        let myArray = [1, 2, 3, 4, 5];             // Array
+        let myFunction = function() { return "Hello from function!"; }; // Function
+
+        // ===== Display Values and Their Types =====
+        console.log("===== Primitive Data Types =====");
+        console.log("String:", myString, "| Type:", typeof myString);
+        console.log("Number:", myNumber, "| Type:", typeof myNumber);
+        console.log("BigInt:", myBigInt, "| Type:", typeof myBigInt);
+        console.log("Boolean:", myBoolean, "| Type:", typeof myBoolean);
+        console.log("Undefined:", myUndefined, "| Type:", typeof myUndefined);
+        console.log("Null:", myNull, "| Type:", typeof myNull); // typeof null is 'object' (JS quirk)
+        console.log("Symbol:", mySymbol, "| Type:", typeof mySymbol);
+
+        console.log("===== Reference Data Types =====");
+        console.log("Object:", myObject, "| Type:", typeof myObject);
+        console.log("Array:", myArray, "| Type:", typeof myArray); // Arrays are objects
+        console.log("Function:", myFunction(), "| Type:", typeof myFunction);
+    </script>
+</body>
+</html>

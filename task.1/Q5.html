@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Greet User</title>
+</head>
+<body>
+<input type="text" id="nameInput" placeholder="Enter your name">
+<button onclick="greet()">Greet</button>
+<p id="message"></p>
+
+<script>
+function greet() {
+    let name = document.getElementById("nameInput").value;
+    document.getElementById("message").textContent = "Hello " + name + "!";
+}
+</script>
+
+</body>
+</html>

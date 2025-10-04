@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Array Methods Example</title>
+</head>
+<body>
+
+<h2>Run All Array Methods</h2>
+<button onclick="runArrayMethods()">Run</button>
+
+<pre id="output"></pre>
+
+<script>
+function runArrayMethods() {
+  let output = "";
+
+  let arr = [1, 2, 3, 4, 5];
+  output += "Initial Array: " + arr + "\n";
+
+  // length
+  output += "Length: " + arr.length + "\n";
+
+  // toString()
+  output += "toString(): " + arr.toString() + "\n";
+
+  // at()
+  output += "at(2): " + arr.at(2) + "\n";
+
+  // join()
+  output += "join('-'): " + arr.join('-') + "\n";
+
+  // pop()
+  let popped = arr.pop();
+  output += "pop(): " + popped + ", Array: " + arr + "\n";
+
+  // push()
+  arr.push(6);
+  output += "push(6): " + arr + "\n";
+
+  // shift()
+  let shifted = arr.shift();
+  output += "shift(): " + shifted + ", Array: " + arr + "\n";
+
+  // unshift()
+  arr.unshift(0);
+  output += "unshift(0): " + arr + "\n";
+
+  // delete()
+  delete arr[1];
+  output += "delete arr[1]: " + arr + "\n";
+
+  // concat()
+  let arr2 = arr.concat([7, 8]);
+  output += "concat([7, 8]): " + arr2 + "\n";
+
+  // copyWithin()
+  let copyArr = [1, 2, 3, 4, 5];
+  copyArr.copyWithin(0, 3);
+  output += "copyWithin(0, 3): " + copyArr + "\n";
+
+  // flat()
+  let nested = [1, 2, [3, 4, [5, 6]]];
+  output += "flat(2): " + nested.flat(2) + "\n";
+
+  // slice()
+  let sliced = arr.slice(1, 3);
+  output += "slice(1, 3): " + sliced + "\n";
+
+  // splice()
+  let spliceArr = [10, 20, 30, 40];
+  let removed = spliceArr.splice(1, 2, 25, 35);
+  output += "splice(1, 2, 25, 35): removed: " + removed + ", array: " + spliceArr + "\n";
+
+  // toSpliced()
+  let toSplicedArr = spliceArr.toSpliced(1, 1, 50);
+  output += "toSpliced(1, 1, 50): new: " + toSplicedArr + ", original: " + spliceArr + "\n";
+
+  // Final output
+  document.getElementById("output").textContent = output;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Comparison Operators</title>
+</head>
+<body>
+    <h1>JavaScript Comparison Operators Example</h1>
+    <div id="output"></div>
+
+    <script>
+        let a = 10;
+        let b = 20;
+        let c = "10";
+
+        // Create a function to display results
+        function showResult(text) {
+            const div = document.getElementById("output");
+            const p = document.createElement("p");
+            p.textContent = text;
+            div.appendChild(p);
+        }
+
+        showResult("Values: a = " + a + ", b = " + b + ", c = " + c);
+
+        // Equality
+        showResult("a == c -> " + (a == c));  // true (value only)
+        showResult("a === c -> " + (a === c)); // false (value + type)
+
+        // Inequality
+        showResult("a != b -> " + (a != b));   // true
+        showResult("a !== c -> " + (a !== c)); // true
+
+        // Greater than
+        showResult("a > b -> " + (a > b));    // false
+        showResult("b > a -> " + (b > a));    // true
+
+        // Greater than or equal
+        showResult("a >= c -> " + (a >= c));  // true
+
+        // Less than
+        showResult("a < b -> " + (a < b));    // true
+
+        // Less than or equal
+        showResult("a <= c -> " + (a <= c));  // true
+
+        // Logical combinations
+        showResult("a < b && a == 10 -> " + (a < b && a == 10)); // true
+        showResult("a > b || a == 10 -> " + (a > b || a == 10)); // true
+    </script>
+</body>
+</html>
